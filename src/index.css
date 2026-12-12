@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@utility no-scrollbar {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes goldSweep {
+  0% {
+    transform: translateX(-140%) rotate(28deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.85;
+  }
+  42% {
+    transform: translateX(170%) rotate(28deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(170%) rotate(28deg);
+    opacity: 0;
+  }
+}
+
+@keyframes starGlintPulse {
+  0%, 100% {
+    transform: scale(0.75) rotate(0deg);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.18) rotate(14deg);
+    opacity: 1;
+  }
+}
+
+.animate-gold-sweep {
+  animation: goldSweep 4.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.animate-star-glint {
+  animation: starGlintPulse 2.8s ease-in-out infinite;
+}
